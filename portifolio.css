@@ -1,0 +1,105 @@
+/* Reset básico para tirar margens e padronizar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Estilo geral */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #f5f5f5;
+  color: #000000;
+}
+
+/* Cabeçalho */
+header {
+  text-align: center;
+  background: linear-gradient(135deg, #150379, #150379);
+  color: white;
+  padding: 3rem 1rem;
+}
+
+header .foto-perfil {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid white;
+  margin-bottom: 1rem;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+header p {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+header .btn {
+  background: white;
+  color: #150379;
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+header .btn:hover {
+  background: #e0e0e0;
+}
+
+/* Seções */
+section {
+  padding: 2rem;
+  max-width: 800px;
+  margin: auto;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #000000;
+}
+
+/* Projetos */
+.projeto {
+  background: white;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 3px 6px rgba(207, 44, 44, 0.1);
+  transition: transform 0.2s;
+}
+
+.projeto:hover {
+  transform: scale(1.02);
+}
+
+/* Contato */
+#contato p {
+  margin: 0.5rem 0;
+  text-align: center;
+}
+
+#contato a {
+  color: #150379;
+  text-decoration: none;
+}
+
+#contato a:hover {
+  text-decoration: underline;
+}
+
+/* Rodapé */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #150379;
+  color: white;
+  margin-top: 2rem;
+}
